@@ -1,0 +1,18 @@
+{
+  "name": "@blake-sullivan-dev/simple-array-utils",
+  "version": "1.2.3",
+  "description": "Typed, zero-dependency TypeScript helper library for array utils (d022b6).",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "node --test dist/**/*.test.js"
+  },
+  "keywords": [
+    "array-utils",
+    "typescript",
+    "sandbox"
+  ],
+  "author": "blake-sullivan-dev",
+  "license": "BSD-3-Clause"
+}
