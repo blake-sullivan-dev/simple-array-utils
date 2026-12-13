@@ -1,0 +1,6 @@
+# blake-sullivan-dev local ignores (d022b6)
+node_modules/
+dist/
+*.tsbuildinfo
+coverage/
+*.log
